@@ -1,0 +1,1 @@
+The applicatio is not a part of this repo, but eventually I'll fill in some detailed info regarding the next steps.
