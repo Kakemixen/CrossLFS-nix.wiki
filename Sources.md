@@ -1,7 +1,7 @@
 * [Cross Linux From Scratch](https://clfs.org/view/clfs-embedded/arm/index.html)
   * A book about how to build a linux system from scratch.
 * [C in nix](https://nixos.wiki/wiki/C)
-  * IMportant stuff about how compiling C in nix works.
+  * Important stuff about how compiling C in nix works.
 * [Nix pills](https://nixos.org/guides/nix-pills/index.html)
   * Collection of bytesized posts about the nix language, real nice way to learn.
 * [Kevin Boone - minimal linux](https://kevinboone.me/pi_minimal.html?i=2)
