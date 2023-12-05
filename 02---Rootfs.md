@@ -4,7 +4,7 @@ This page will describe the setup of the rootfs.
 
 ## Read-only part
 
-The main part of the system is a read-only squashfs filesystem, containing all binaries and configuration files for the system to run. This will be the main part of a software update.
+The main part of the system is a read-only squashfs filesystem ([guide](https://tldp.org/HOWTO/SquashFS-HOWTO/creatingandusing.html)), containing all binaries and configuration files for the system to run. This will be the main part of a software update.
 
 ## Writable part
 
